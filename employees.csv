@@ -1,0 +1,5 @@
+empid,empname,gender,department,Role,age,education,salary
+101,sawez,male,IT,software engineer,21,12th pass,20000.0
+102,noman,male,IT,software engineer,32,12th pass,25000.0
+103,sharique,male,saler,sales manager,43,12th pass,40000.0
+104,arshiya,female,development,backend developer,21,12th pass,20000.0
